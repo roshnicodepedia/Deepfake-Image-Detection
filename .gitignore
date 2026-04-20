@@ -1,0 +1,19 @@
+# Do NOT upload dataset
+dataset/
+Images/
+Fake_Images/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Zip files
+*.zip
