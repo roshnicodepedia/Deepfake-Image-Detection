@@ -218,5 +218,7 @@ Sample images are provided in the `sample_images/` folder for testing.
 ---
 
 ## 👨‍💻 Author
+
 Sanidhya Modi
+
 Roshni Rajani
